@@ -1,0 +1,18 @@
+.shape {
+    margin-top: 8px;
+    margin-bottom: 8px;
+    background: gray;
+}
+
+
+.shape.circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.shape.square {
+    width: 100px;
+    height: 100px;
+    border-radius: 0%;
+}
